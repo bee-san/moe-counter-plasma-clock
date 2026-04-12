@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="Appearance">
+    <entry name="theme" type="String">
+      <label>The Moe-Counter theme used to render the clock digits.</label>
+      <default>moebooru</default>
+    </entry>
+    <entry name="showSeconds" type="Bool">
+      <label>Whether seconds are shown in the clock.</label>
+      <default>false</default>
+    </entry>
+    <entry name="timeFormatMode" type="String">
+      <label>How the clock chooses between 24-hour and 12-hour time.</label>
+      <default>system</default>
+    </entry>
+  </group>
+</kcfg>

@@ -1,0 +1,22 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "com.bee.moecounterclock",
+    "Name": "Moe Counter Clock",
+    "Description": "A standalone Plasma 6 desktop clock that renders Moe-Counter themes locally in QML.",
+    "Icon": "preferences-system-time",
+    "Authors": [
+      {
+        "Name": "bee"
+      }
+    ],
+    "License": "MIT",
+    "Category": "Date and Time",
+    "Version": "0.1.0"
+  },
+  "X-KDE-ParentApp": "org.kde.plasmashell",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-Provides": [
+    "org.kde.plasma.time"
+  ]
+}
