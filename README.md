@@ -1,6 +1,6 @@
 # Moe Counter Plasma 6 Desktop Clock
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 `com.bee.moecounterclock` is a standalone Plasma 6 plasmoid that renders Moe-Counter digit themes locally in QML. It vendors the upstream theme asset catalog and replaces the original Node/Express/SVG server with a Plasma-native clock renderer.
 
